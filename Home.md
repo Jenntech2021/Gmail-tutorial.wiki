@@ -1,6 +1,5 @@
-# Using Gmail-tutorial for Desktop and Mobile **!
+**#  Using Gmail-tutorial for Desktop and Mobile**
 
-# Task-Oriented Documentation
 
 >1.  Creating a Gmail Account*
   2. How to Operate emails 
